@@ -1,0 +1,35 @@
+# Entorno Virtual de Python
+venv/
+env/
+ENV/
+.venv/
+
+# Archivos de Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Archivos de Configuración Local y Secretos
+.env
+.env.local
+.env.*.local
+
+# Archivos de Base de Datos Local / SQLite (por si usas respaldos o pruebas)
+*.db
+*.sqlite3
+
+# IDEs y Editores de Código (VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs de error y ejecución
+*.log
+
+# Archivos temporales de Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
